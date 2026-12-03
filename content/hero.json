@@ -18,9 +18,9 @@
   "sceneImage": "/images/hero/covehead-lighhouse.jpg",
   "sceneImageMobile": "/images/hero/covehead-lighhouse.jpg",
   "floatingIcons": [
-    "/images/icon-pencil.svg",
-    "/images/icon-rocket.svg",
-    "/images/icon-browser.svg",
-    "/images/icon-chat.svg"
+    "/images/pencil.webp",
+    "/images/rocket.webp",
+    "/images/browser.webp",
+    "/images/bubble.webp"
   ]
 }
